@@ -107,6 +107,7 @@ export const CRH: Record<string, string> = {
   'Registry as of': 'Reyestr vaziyeti',
   'Media website ↗': 'Mediyanıñ saytı ↗',
   'Media community ↗': 'Mediyanıñ cemaati ↗',
+  'Brand profile': 'Brend dosyesi',
   'DECLARED CONTACT DETAILS': 'BİLDİRİLGEN BAĞLANTI MALÜMATI',
   'How to contact': 'Nasıl bağlanmalı',
   'Reproduced from the National Council’s published registry as of 1 August 2026.': 'Malümat Milliy Şuranıñ 01.08.2026 vaziyetine köre ilân etilgen reyestrinden alındı.',
