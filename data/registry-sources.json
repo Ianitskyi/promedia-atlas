@@ -26,5 +26,12 @@
     "capturedAt": "2026-11-16T08:38:20.603072+00:00",
     "snapshotSha256": "e0d5d88b03f630ca8d3b473e0c68a35de9d29c639265ea999e621d83fbfb932f",
     "workbookSha256": "d011c37fd2e2cc4da6eabd8d8209c2279ef0d0539910a1bff3d0552ef7e9a1ef"
+  },
+  "2026-12-01": {
+    "sourcePage": "https://webportal.nrada.gov.ua/derzhavnyj-reyestr-sub-yektiv-informatsijnoyi-diyalnosti-u-sferi-telebachennya-i-radiomovlennya/",
+    "sourceUrl": "https://webportal.nrada.gov.ua/wp-content/uploads/2026/12/dodatok_perelik-subyektiv-u-sferi-media-stanom-na-01.12.2026.xlsx",
+    "capturedAt": "2026-12-21T17:58:37.968072+00:00",
+    "snapshotSha256": "d1553fd2b5c4f2de1cc9af85c1f5f4ab0db6f4b46f70ee5b346bb344911ed07b",
+    "workbookSha256": "af38f8b1d2196f4203aa2c044698a76912356344516030dba31c2232d078732c"
   }
 }
