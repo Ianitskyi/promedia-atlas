@@ -8,6 +8,8 @@ const isCodexSeatbeltSandbox = process.env.CODEX_SANDBOX === 'seatbelt';
 const localBindingConfig = {
   main: 'vinext/server/fetch-handler',
   compatibility_flags: ['nodejs_compat'],
+  // Сервер читає файли карток (public/data/profiles) напряму, без запиту до власного сайту.
+  assets: { binding: 'ASSETS' },
   d1_databases: [],
   r2_buckets: [],
 };
