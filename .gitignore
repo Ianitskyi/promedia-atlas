@@ -39,3 +39,5 @@ next-env.d.ts
 /data/registry-source-*.xlsx
 *.tsbuildinfo
 __pycache__/
+/public/data/profiles/
+/public/sitemap-media.xml

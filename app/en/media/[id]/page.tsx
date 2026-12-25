@@ -1,2 +1,3 @@
-import Profile from '../../../media/[id]/profile';
-export default async function EnglishMediaPage({params}:{params:Promise<{id:string}>}){const {id}=await params;return <Profile id={id} locale="en"/>}
+import {cardHead,cardPage} from '../../../media/[id]/card';
+export const generateMetadata=cardHead('en');
+export default cardPage('en');

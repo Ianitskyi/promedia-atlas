@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://atlas.promedia.report/sitemap.xml
+Sitemap: https://atlas.promedia.report/sitemap-media.xml
