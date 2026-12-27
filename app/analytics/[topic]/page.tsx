@@ -1,1 +1,1 @@
-import {AnalyticsTopic} from '../analytics-content'; export default async function Page({params}:{params:Promise<{topic:string}>}){const {topic}=await params;return <AnalyticsTopic locale="uk" topic={topic}/>}
+import {AnalyticsTopic} from '../analytics-content'; import {topicHead} from '../metadata'; export const generateMetadata=topicHead('uk'); export default async function Page({params}:{params:Promise<{topic:string}>}){const {topic}=await params;return <AnalyticsTopic locale="uk" topic={topic}/>}

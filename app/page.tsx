@@ -7,8 +7,8 @@ export const metadata: Metadata = {
     canonical: 'https://atlas.promedia.report/',
     languages: {
       uk: 'https://atlas.promedia.report/',
-      en: 'https://atlas.promedia.report/en/',
-      ...crhAlternate('https://atlas.promedia.report/crh/'),
+      en: 'https://atlas.promedia.report/en',
+      ...crhAlternate('https://atlas.promedia.report/crh'),
       'x-default': 'https://atlas.promedia.report/',
     },
   },

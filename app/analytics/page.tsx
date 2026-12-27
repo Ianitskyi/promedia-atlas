@@ -1,1 +1,1 @@
-import {AnalyticsIndex} from './analytics-content'; export default function Page(){return <AnalyticsIndex locale="uk"/>}
+import {AnalyticsIndex} from './analytics-content'; import {analyticsMetadata} from './metadata'; export const metadata=analyticsMetadata('uk'); export default function Page(){return <AnalyticsIndex locale="uk"/>}
