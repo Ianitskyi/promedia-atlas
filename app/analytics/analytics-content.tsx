@@ -4,13 +4,13 @@ import {RegistryHistory, RegulatoryActions} from '../registry-history';
 import UtilityNav from '../utility-nav';
 import {makeTr,prefix,REGIONS_CRH,type Locale} from '@/lib/i18n';
 import {registryL10n} from '@/lib/registry-i18n';
+import {topics} from './topics';
 const T=(locale:Locale,uk:string,english:string)=>makeTr(locale)(uk,english);
 type RegistryContact={email?:string;phone?:string;address?:string};
 type Registry={media:{id:string;names:string[];foreign:boolean;categories:string[];entities:string[];locations:{region:string}[];contacts:RegistryContact[]}[];entities:Record<string,{name:string}>;regions:{id:string;name:string}[]};
 type BrandIndex=Record<string,{id:string;name:string;count:number}>;
 type Contacts={registrationDateAvailable:boolean;notes:Record<string,string>;emails:GroupSet;phones:GroupSet;addresses:GroupSet};
 type GroupSet={duplicateGroups:number;mediaInGroups:number;groups:{label:string;count:number;mediaIds:string[]}[]};
-const topics=[['history','Історія реєстру','Registry history','Підсумок тенденцій з початку спостережень і збережені знімки: поява, відсутність і зміни записів.','A trend summary since observations began, plus the saved snapshots: appearances, absences and changed records.'],['regulatory-actions','Штрафи','Fines','Перевірені повідомлення Нацради з посиланнями на джерела.','Checked National Council reports with source links.'],['geography','Географія','Geography','Розподіл реєстрацій за областями та окремо іноземні медіа.','Distribution by region and foreign media.'],['categories','Види діяльності','Activity types','Структура реєстру за видами медійної діяльності.','Registry structure by media activity.'],['legal-forms','Юридичні форми','Legal forms','Скільки медіа оформлено на ТОВ, ФОП, ГО та інші типи суб’єктів.','How many media identifiers are registered to LLCs, sole proprietors, NGOs and other entity types.'],['registrants','Портфелі осіб і компаній','Person and company portfolios','Суб’єкти з найбільшою кількістю медіаідентифікаторів.','Entities with the largest numbers of media identifiers.'],['shared-contacts','Збіги контактів','Shared contacts','Повторювані email, телефони й адреси як сигнали для перевірки.','Repeated emails, phones and addresses as review signals.']] as const;
 type ChartDatum={key:string;label:string;value:number;note?:string};
 function chartNumber(value:number,en:boolean){return value.toLocaleString(en?'en-US':'uk-UA')}
 function barDomain(values:number[]){

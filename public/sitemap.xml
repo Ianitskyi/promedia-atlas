@@ -4,22 +4,22 @@
   <url>
     <loc>https://atlas.promedia.report/</loc>
     <xhtml:link rel="alternate" hreflang="uk" href="https://atlas.promedia.report/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.promedia.report/en/" />
-    <xhtml:link rel="alternate" hreflang="crh" href="https://atlas.promedia.report/crh/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.promedia.report/en" />
+    <xhtml:link rel="alternate" hreflang="crh" href="https://atlas.promedia.report/crh" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://atlas.promedia.report/" />
   </url>
   <url>
-    <loc>https://atlas.promedia.report/en/</loc>
+    <loc>https://atlas.promedia.report/en</loc>
     <xhtml:link rel="alternate" hreflang="uk" href="https://atlas.promedia.report/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.promedia.report/en/" />
-    <xhtml:link rel="alternate" hreflang="crh" href="https://atlas.promedia.report/crh/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.promedia.report/en" />
+    <xhtml:link rel="alternate" hreflang="crh" href="https://atlas.promedia.report/crh" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://atlas.promedia.report/" />
   </url>
   <url>
-    <loc>https://atlas.promedia.report/crh/</loc>
+    <loc>https://atlas.promedia.report/crh</loc>
     <xhtml:link rel="alternate" hreflang="uk" href="https://atlas.promedia.report/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.promedia.report/en/" />
-    <xhtml:link rel="alternate" hreflang="crh" href="https://atlas.promedia.report/crh/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.promedia.report/en" />
+    <xhtml:link rel="alternate" hreflang="crh" href="https://atlas.promedia.report/crh" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://atlas.promedia.report/" />
   </url>
   <url>
@@ -39,5 +39,131 @@
     <xhtml:link rel="alternate" hreflang="uk" href="https://atlas.promedia.report/analytics" />
     <xhtml:link rel="alternate" hreflang="en" href="https://atlas.promedia.report/en/analytics" />
     <xhtml:link rel="alternate" hreflang="crh" href="https://atlas.promedia.report/crh/analytics" />
+  </url>
+  <url>
+    <loc>https://atlas.promedia.report/analytics/history</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://atlas.promedia.report/analytics/history" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.promedia.report/en/analytics/history" />
+    <xhtml:link rel="alternate" hreflang="crh" href="https://atlas.promedia.report/crh/analytics/history" />
+  </url>
+  <url>
+    <loc>https://atlas.promedia.report/en/analytics/history</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://atlas.promedia.report/analytics/history" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.promedia.report/en/analytics/history" />
+    <xhtml:link rel="alternate" hreflang="crh" href="https://atlas.promedia.report/crh/analytics/history" />
+  </url>
+  <url>
+    <loc>https://atlas.promedia.report/crh/analytics/history</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://atlas.promedia.report/analytics/history" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.promedia.report/en/analytics/history" />
+    <xhtml:link rel="alternate" hreflang="crh" href="https://atlas.promedia.report/crh/analytics/history" />
+  </url>
+  <url>
+    <loc>https://atlas.promedia.report/analytics/regulatory-actions</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://atlas.promedia.report/analytics/regulatory-actions" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.promedia.report/en/analytics/regulatory-actions" />
+    <xhtml:link rel="alternate" hreflang="crh" href="https://atlas.promedia.report/crh/analytics/regulatory-actions" />
+  </url>
+  <url>
+    <loc>https://atlas.promedia.report/en/analytics/regulatory-actions</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://atlas.promedia.report/analytics/regulatory-actions" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.promedia.report/en/analytics/regulatory-actions" />
+    <xhtml:link rel="alternate" hreflang="crh" href="https://atlas.promedia.report/crh/analytics/regulatory-actions" />
+  </url>
+  <url>
+    <loc>https://atlas.promedia.report/crh/analytics/regulatory-actions</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://atlas.promedia.report/analytics/regulatory-actions" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.promedia.report/en/analytics/regulatory-actions" />
+    <xhtml:link rel="alternate" hreflang="crh" href="https://atlas.promedia.report/crh/analytics/regulatory-actions" />
+  </url>
+  <url>
+    <loc>https://atlas.promedia.report/analytics/geography</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://atlas.promedia.report/analytics/geography" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.promedia.report/en/analytics/geography" />
+    <xhtml:link rel="alternate" hreflang="crh" href="https://atlas.promedia.report/crh/analytics/geography" />
+  </url>
+  <url>
+    <loc>https://atlas.promedia.report/en/analytics/geography</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://atlas.promedia.report/analytics/geography" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.promedia.report/en/analytics/geography" />
+    <xhtml:link rel="alternate" hreflang="crh" href="https://atlas.promedia.report/crh/analytics/geography" />
+  </url>
+  <url>
+    <loc>https://atlas.promedia.report/crh/analytics/geography</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://atlas.promedia.report/analytics/geography" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.promedia.report/en/analytics/geography" />
+    <xhtml:link rel="alternate" hreflang="crh" href="https://atlas.promedia.report/crh/analytics/geography" />
+  </url>
+  <url>
+    <loc>https://atlas.promedia.report/analytics/categories</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://atlas.promedia.report/analytics/categories" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.promedia.report/en/analytics/categories" />
+    <xhtml:link rel="alternate" hreflang="crh" href="https://atlas.promedia.report/crh/analytics/categories" />
+  </url>
+  <url>
+    <loc>https://atlas.promedia.report/en/analytics/categories</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://atlas.promedia.report/analytics/categories" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.promedia.report/en/analytics/categories" />
+    <xhtml:link rel="alternate" hreflang="crh" href="https://atlas.promedia.report/crh/analytics/categories" />
+  </url>
+  <url>
+    <loc>https://atlas.promedia.report/crh/analytics/categories</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://atlas.promedia.report/analytics/categories" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.promedia.report/en/analytics/categories" />
+    <xhtml:link rel="alternate" hreflang="crh" href="https://atlas.promedia.report/crh/analytics/categories" />
+  </url>
+  <url>
+    <loc>https://atlas.promedia.report/analytics/legal-forms</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://atlas.promedia.report/analytics/legal-forms" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.promedia.report/en/analytics/legal-forms" />
+    <xhtml:link rel="alternate" hreflang="crh" href="https://atlas.promedia.report/crh/analytics/legal-forms" />
+  </url>
+  <url>
+    <loc>https://atlas.promedia.report/en/analytics/legal-forms</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://atlas.promedia.report/analytics/legal-forms" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.promedia.report/en/analytics/legal-forms" />
+    <xhtml:link rel="alternate" hreflang="crh" href="https://atlas.promedia.report/crh/analytics/legal-forms" />
+  </url>
+  <url>
+    <loc>https://atlas.promedia.report/crh/analytics/legal-forms</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://atlas.promedia.report/analytics/legal-forms" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.promedia.report/en/analytics/legal-forms" />
+    <xhtml:link rel="alternate" hreflang="crh" href="https://atlas.promedia.report/crh/analytics/legal-forms" />
+  </url>
+  <url>
+    <loc>https://atlas.promedia.report/analytics/registrants</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://atlas.promedia.report/analytics/registrants" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.promedia.report/en/analytics/registrants" />
+    <xhtml:link rel="alternate" hreflang="crh" href="https://atlas.promedia.report/crh/analytics/registrants" />
+  </url>
+  <url>
+    <loc>https://atlas.promedia.report/en/analytics/registrants</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://atlas.promedia.report/analytics/registrants" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.promedia.report/en/analytics/registrants" />
+    <xhtml:link rel="alternate" hreflang="crh" href="https://atlas.promedia.report/crh/analytics/registrants" />
+  </url>
+  <url>
+    <loc>https://atlas.promedia.report/crh/analytics/registrants</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://atlas.promedia.report/analytics/registrants" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.promedia.report/en/analytics/registrants" />
+    <xhtml:link rel="alternate" hreflang="crh" href="https://atlas.promedia.report/crh/analytics/registrants" />
+  </url>
+  <url>
+    <loc>https://atlas.promedia.report/analytics/shared-contacts</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://atlas.promedia.report/analytics/shared-contacts" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.promedia.report/en/analytics/shared-contacts" />
+    <xhtml:link rel="alternate" hreflang="crh" href="https://atlas.promedia.report/crh/analytics/shared-contacts" />
+  </url>
+  <url>
+    <loc>https://atlas.promedia.report/en/analytics/shared-contacts</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://atlas.promedia.report/analytics/shared-contacts" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.promedia.report/en/analytics/shared-contacts" />
+    <xhtml:link rel="alternate" hreflang="crh" href="https://atlas.promedia.report/crh/analytics/shared-contacts" />
+  </url>
+  <url>
+    <loc>https://atlas.promedia.report/crh/analytics/shared-contacts</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://atlas.promedia.report/analytics/shared-contacts" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.promedia.report/en/analytics/shared-contacts" />
+    <xhtml:link rel="alternate" hreflang="crh" href="https://atlas.promedia.report/crh/analytics/shared-contacts" />
   </url>
 </urlset>
